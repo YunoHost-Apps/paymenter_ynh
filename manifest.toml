@@ -69,8 +69,8 @@ ram.runtime = "50M"
 
     [resources.sources.main]
     in_subdir = false
-    url = "https://github.com/Paymenter/Paymenter/archive/refs/tags/v1.6.1.tar.gz"
-    sha256 = "0aa70413759b48c8932050f4918587aecec973e170347b631f743d03dece8fee"
+    url = "https://github.com/Paymenter/Paymenter/releases/download/v1.6.1/paymenter.tar.gz"
+    sha256 = "979e575b2e1cce95d28bb3f59eafee45300dbc3edb5b09c4b911a18da0fd47eb"
 
     autoupdate.strategy = "latest_github_release"
 
