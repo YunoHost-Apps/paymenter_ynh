@@ -7,7 +7,7 @@ name = "Paymenter"
 description.en = "Webshop solution for hostings"
 description.fr = "Solution de boutique en ligne pour les hébergements"
 
-version = "1.6.2~ynh1"
+version = "1.6.3~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -69,8 +69,8 @@ ram.runtime = "50M"
 
     [resources.sources.main]
     in_subdir = false
-    url = "https://github.com/Paymenter/Paymenter/releases/download/v1.6.2/paymenter.tar.gz"
-    sha256 = "2ec9ee7bee04bedaa582124a15610ca359bd1e6b48c0de40c79661756eb01940"
+    url = "https://github.com/Paymenter/Paymenter/archive/refs/tags/v1.6.3.tar.gz"
+    sha256 = "add4945f8a1627c5039d3d02dfd25bbcc4c2d05604282273772e35d8d085bf33"
 
     autoupdate.strategy = "latest_github_release"
 
